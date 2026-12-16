@@ -1,8 +1,3 @@
-# Test Log
-
-Test results will be documented here.
-# Test log - Personal Expense Budget Advisor (AI-07)
-
 ## A. Offline logic tests (no API) - DONE
 Command: `python -m pytest tests -v`
 Result: **23 passed, 0 failed** (run on 2026-12-16).
