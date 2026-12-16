@@ -88,4 +88,4 @@ python run_tests.py --prompt categorise_v2
 ## D. End-to-end check on the deployed app
 - [x] Sample CSV runs end-to-end on Streamlit Community Cloud
 - [x] Over-budget warning appears when the budget is below total spend
-- [ ] Downloaded CSV has no blank categories
+- [x] Downloaded CSV has no blank categories
