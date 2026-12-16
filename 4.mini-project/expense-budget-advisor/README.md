@@ -105,7 +105,7 @@ Settings: temperature `0`, JSON response mode, batches of up to 40 descriptions 
 ## 5. Test results (pass / fail)
 Full details are in [`test-log.md`](test-log.md).
 
-**A. Offline logic tests (no API):** `python -m pytest tests -v` → `PASTE RESULT, e.g. 23 passed`.
+**A. Offline logic tests (no API):** `python -m pytest tests -v` → `23 passed`.
 They cover validation errors, the UPI/account-number block, pandas totals, refund netting, budget gap, search and forecast, invalid AI JSON, API exceptions, and checks that only blank-category descriptions are sent to the AI.
 
 **B. Live AI categorisation tests: 14 inputs, `openai/gpt-oss-120b`** (`python run_tests.py --prompt categorise_v1|v2`)
