@@ -2,7 +2,7 @@
 
 ## A. Offline logic tests (no API) - DONE
 Command: `python -m pytest tests -v`
-Result: **20 passed, 0 failed** (run on 2026-12-14).
+Result: **23 passed, 0 failed** (run on 2026-12-16).
 
 | # | What is tested | Result |
 |---|---|---|
@@ -26,6 +26,9 @@ Result: **20 passed, 0 failed** (run on 2026-12-14).
 | 18 | Invented numbers in AI advice are flagged | PASS |
 | 19 | Summary over 120 words is retried, then truncated | PASS |
 | 20 | Advice naming categories not in the totals is rejected | PASS |
+| 21 | Search applies the text query and filters | PASS |
+| 22 | Next-month estimate scales net and category totals | PASS |
+| 23 | No estimate with fewer than seven days of data | PASS |
 
 ## B. AI categorisation tests (real Groq calls) - TO RUN
 These need your `GROQ_API_KEY`, so they have **not** been run yet. Do not fill in results by hand - run:
